@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bugtaleri.dk - Sine</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'brand-primary': '#E6F5C7',   // Lys Pastelfarvet Gul-Grøn
+              'brand-pink': '#FFB6C1',      // Klar Lyserød
+              'brand-dark': '#2D2C2F',      // Dyb Mørkegrå/Sort
+              'brand-accent': '#FFD166',    // Varm Solgul
+              'brand-green': '#7CBF45',     // Levende Grøn
+              'brand-blue': '#66B2FF',      // Mellem Blå
+              'brand-orange': '#FF6B6B',    // Ild Orange
+              'brand-red': '#D63031',       // Signalrød
+            },
+            fontFamily: {
+              sans: ['"Baloo 2"', 'sans-serif'],
+              body: ['"Poppins"', 'sans-serif'],
+            },
+          },
+        },
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "react-router-dom": "https://aistudiocdn.com/react-router-dom@^7.8.2"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-brand-primary font-body text-brand-dark">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
